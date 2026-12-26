@@ -19,5 +19,7 @@
 <p align="center">
   <a href="https://rakami.ps"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rakamips/.github/main/profile/visit-dark.png"><img src="https://raw.githubusercontent.com/Rakamips/.github/main/profile/visit.png" height="44" alt="Visit website"></picture></a>
   &nbsp;
+  <a href="https://huggingface.co/rakami-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rakamips/.github/main/profile/hugging-face-dark.png"><img src="https://raw.githubusercontent.com/Rakamips/.github/main/profile/hugging-face.png" height="44" alt="Hugging Face"></picture></a>
+  &nbsp;
   <a href="mailto:info@rakami.ps"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rakamips/.github/main/profile/write-dark.png"><img src="https://raw.githubusercontent.com/Rakamips/.github/main/profile/write.png" height="44" alt="Write to us"></picture></a>
 </p>
